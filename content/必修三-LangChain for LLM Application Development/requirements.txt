@@ -1,7 +1,7 @@
 DateTime==5.5
 docarray==0.40.0
-langchain==0.2.3
-langchain-community==0.2.4
+langchain==0.3.0.dev1
+langchain-community==0.2.9
 langchain_experimental==0.0.60
 numexpr==2.10.0
 openai==1.33.0
